@@ -1,10 +1,11 @@
-import { motion } from 'motion/react';
+import { useState } from 'react';
+import { motion, AnimatePresence } from 'motion/react';
 import { useLanguage } from '../context/LanguageContext';
 import { t } from '../data/translations';
+import { ChevronDown, ChevronUp } from 'lucide-react';
 
 const clients = [
   { name: "AstraZeneca", src: "/clients/AstraZeneca.png" },
-  { name: "GSK", src: "/clients/GSK.png" },
   { name: "Eva Pharma", src: "/clients/Eva_pharma.png" },
   { name: "Rameda", src: "/clients/Rameda.jpeg" },
   { name: "ArabcoMed", src: "/clients/ArabcoMed.png" },
@@ -12,23 +13,24 @@ const clients = [
   { name: "Eipico", src: "/clients/Eipico.jpeg" },
   { name: "Chemipharm", src: "/clients/Chemipharm.png" },
   { name: "CID", src: "/clients/CID.jpeg" },
-  { name: "MUP", src: "/clients/MUP.png" }
+  { name: "MUP", src: "/clients/MUP.png" },
+  { name: "ArtPharma", src: "/clients/ArtPharma.png" },
+  { name: "Ateco", src: "/clients/ateco.png" },
+  { name: "Hochster", src: "/clients/hochster.png" },
+  { name: "Badr Pharma", src: "/clients/badrpharma.png" },
+  { name: "Horus Pharma", src: "/clients/horuspharma.jpeg" },
+  { name: "Lilly", src: "/clients/lilly.jpeg" },
+  { name: "Panax Pharma", src: "/clients/panaxpharma.jpg" },
+  { name: "Sidco Pharma", src: "/clients/sidcopharma.png" }
 ];
 
 export default function Projects() {
   const { lang } = useLanguage();
   const content = t[lang].projects;
+  const [isExpanded, setIsExpanded] = useState(false);
 
-  const gallery = [
-    "/images/image8.jpg",
-    "/images/image9.jpg",
-    "/images/image10.jpg",
-    "/images/image11.jpg",
-    "/images/image12.jpg",
-    "/images/image13.jpg",
-    "/images/image14.jpg",
-    "/images/image15.jpg"
-  ];
+  const gallery = Array.from({ length: 56 }, (_, i) => `/images/image${i + 1}.jpg`);
+  const displayedGallery = isExpanded ? gallery : gallery.slice(0, 20);
 
   return (
     <section id="projects" className="py-24 bg-white">
@@ -38,24 +40,46 @@ export default function Projects() {
           <div className="w-16 h-1 bg-gold mx-auto" />
         </div>
         
-        <div className="columns-1 sm:columns-2 lg:columns-4 gap-4 mb-20 space-y-4">
-          {gallery.map((img, idx) => (
-            <motion.div 
-              key={idx}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: idx * 0.1 }}
-              className="relative overflow-hidden rounded-sm group bg-gray-100 break-inside-avoid"
-            >
-              <img 
-                src={img} 
-                alt="Clean Room Project" 
-                className="w-full h-auto group-hover:scale-105 transition-transform duration-700 ease-out"
-              />
-              <div className="absolute inset-0 ring-1 ring-inset ring-navy/10 pointer-events-none" />
-            </motion.div>
-          ))}
+        <motion.div layout className="columns-1 sm:columns-2 lg:columns-4 gap-4 mb-12 space-y-4">
+          <AnimatePresence>
+            {displayedGallery.map((img, idx) => (
+              <motion.div 
+                layout
+                key={img}
+                initial={{ opacity: 0, scale: 0.9 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 0.9 }}
+                transition={{ duration: 0.4 }}
+                className="relative overflow-hidden rounded-sm group bg-gray-100 break-inside-avoid"
+              >
+                <img 
+                  src={img} 
+                  alt="Clean Room Project" 
+                  className="w-full h-auto group-hover:scale-105 transition-transform duration-700 ease-out"
+                />
+                <div className="absolute inset-0 ring-1 ring-inset ring-navy/10 pointer-events-none" />
+              </motion.div>
+            ))}
+          </AnimatePresence>
+        </motion.div>
+
+        <div className="flex justify-center mb-24">
+          <button
+            onClick={() => setIsExpanded(!isExpanded)}
+            className="group flex items-center gap-2 px-8 py-4 bg-navy text-white rounded-full font-medium hover:bg-navy/90 transition-all duration-300 shadow-lg hover:shadow-xl"
+          >
+            {isExpanded ? (
+              <>
+                <span>{content.showLess}</span>
+                <ChevronUp className="w-5 h-5 group-hover:-translate-y-1 transition-transform" />
+              </>
+            ) : (
+              <>
+                <span>{content.showMore}</span>
+                <ChevronDown className="w-5 h-5 group-hover:translate-y-1 transition-transform" />
+              </>
+            )}
+          </button>
         </div>
 
         <div>
