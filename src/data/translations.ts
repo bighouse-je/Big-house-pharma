@@ -52,6 +52,10 @@ export const t = {
       ],
       disclaimer: "Flexible Material Solutions: We offer flexible sourcing through qualified local and international suppliers for the optimum balance of quality, performance, and budget — never limited to a single manufacturer."
     },
+    localProducts: {
+      title: "Our Local Products",
+      desc: "Discover our range of high-quality local products engineered for clean room environments."
+    },
     whyUs: {
       title: "Why BIG HOUSE PHARMA",
       items: [
@@ -69,7 +73,9 @@ export const t = {
     },
     projects: {
       title: "Projects & Clients",
-      trustedBy: "Trusted By"
+      trustedBy: "Trusted By",
+      showMore: "Show More",
+      showLess: "Show Less"
     },
     presence: {
       title: "Our Presence",
@@ -139,6 +145,10 @@ export const t = {
       ],
       disclaimer: "حلول مرنة في الخامات: نوفر خيارات توريد مرنة من موردين محليين ودوليين مؤهلين لتحقيق التوازن الأمثل بين الجودة والأداء والتكلفة، دون التقيد بعلامة تجارية واحدة."
     },
+    localProducts: {
+      title: "منتجاتنا المحلية",
+      desc: "اكتشف مجموعتنا من المنتجات المحلية عالية الجودة المصممة لبيئات الغرف النظيفة."
+    },
     whyUs: {
       title: "لماذا بيج هاوس فارما",
       items: [
@@ -156,7 +166,9 @@ export const t = {
     },
     projects: {
       title: "المشاريع والعملاء",
-      trustedBy: "موثوق من"
+      trustedBy: "موثوق من",
+      showMore: "عرض المزيد",
+      showLess: "عرض أقل"
     },
     presence: {
       title: "حضورنا",
