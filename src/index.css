@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0A192F;
+  --color-navy-light: #112240;
+  --color-gold: #C5A880;
+  --color-surface: #F8F9FA;
+  
+  --font-sans: 'Manrope', 'Cairo', sans-serif;
+  --font-display: 'Outfit', 'Cairo', sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-surface text-navy font-sans antialiased overflow-x-hidden;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+}
+
+/* Print Friendly Styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    @apply bg-white;
+  }
+  section {
+    page-break-inside: avoid;
+  }
+}
