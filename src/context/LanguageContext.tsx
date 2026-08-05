@@ -11,13 +11,21 @@ interface LanguageContextType {
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
 export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [lang, setLang] = useState<Language>('en');
+  const [lang, setLang] = useState<Language>(() => {
+    if (typeof window !== 'undefined') {
+      const saved = localStorage.getItem('app_lang') as Language;
+      if (saved === 'en' || saved === 'ar') return saved;
+      if (navigator.language.startsWith('ar')) return 'ar';
+    }
+    return 'en';
+  });
   
   const dir = lang === 'ar' ? 'rtl' : 'ltr';
 
   useEffect(() => {
     document.documentElement.dir = dir;
     document.documentElement.lang = lang;
+    localStorage.setItem('app_lang', lang);
   }, [lang, dir]);
 
   const toggleLang = () => setLang(prev => prev === 'en' ? 'ar' : 'en');
