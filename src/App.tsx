@@ -6,6 +6,7 @@ import About from './components/About';
 import VisionMission from './components/VisionMission';
 import Services from './components/Services';
 import Products from './components/Products';
+import LocalProducts from './components/LocalProducts';
 import WhyUs from './components/WhyUs';
 import Projects from './components/Projects';
 import Presence from './components/Presence';
@@ -22,6 +23,7 @@ export default function App() {
           <VisionMission />
           <Services />
           <Products />
+          <LocalProducts />
           <WhyUs />
           <Projects />
           <Presence />
