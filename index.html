@@ -1,32 +1,914 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Outfit:wght@300;400;500;700&family=Manrope:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <title>Big House Pharma | Clean Room Solutions</title>
-    
-    <!-- Favicons -->
-    <link rel="icon" type="image/png" href="/logo.png" />
-    <link rel="apple-touch-icon" href="/logo.png" />
-    
-    <!-- Open Graph / Facebook / WhatsApp -->
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Big House Pharma | Clean Room Solutions" />
-    <meta property="og:description" content="Your Trusted Partner for Complete Clean Room Solutions. Engineering, supply, installation, and maintenance for pharmaceutical and healthcare facilities." />
-    <meta property="og:image" content="https://i.ibb.co/mrL6BgrZ/1001028803.png" />
-    
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Big House Pharma | Clean Room Solutions" />
-    <meta name="twitter:description" content="Your Trusted Partner for Complete Clean Room Solutions. Engineering, supply, installation, and maintenance for pharmaceutical and healthcare facilities." />
-    <meta name="twitter:image" content="https://i.ibb.co/mrL6BgrZ/1001028803.png" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Big House Pharma | Clean Room Solutions</title>
+<meta name="description" content="حلول غرف نظيفة متكاملة لشركات الأدوية والرعاية الصحية. هندسة وتوريد وتركيب وصيانة من بيج هاوس فارما في العبور، مصر.">
+<link rel="icon" type="image/png" href="/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Big House Pharma | Clean Room Solutions">
+<meta property="og:description" content="Your Trusted Partner for Complete Clean Room Solutions. Engineering, supply, installation, and maintenance for pharmaceutical and healthcare facilities.">
+<meta property="og:image" content="https://big-house.pages.dev/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://big-house.pages.dev/">
+<meta name="twitter:image" content="https://big-house.pages.dev/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<script type="application/ld+json" id="faqSchema"></script>
+<style>
+:root{
+ --navy:#0a192f;--navy2:#112240;--brass:#c5a880;--ink:#16263f;--muted:#5a6a82;
+ --line:#dde3ec;--bg:#ffffff;--panel:#f4f6f9;--ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Cairo","Manrope",sans-serif;color:var(--ink);background:var(--bg);overflow-x:hidden}
+[dir="ltr"] body{font-family:"Manrope","Cairo",sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;top:-64px;inset-inline-start:16px;z-index:100;background:var(--navy);color:#fff;padding:8px 16px;border-radius:8px;transition:top .3s var(--ease)}
+.skip:focus{top:12px}
+/* type styles (skill B1) */
+.heading-1{font-size:60px;line-height:60px;font-weight:600;text-wrap:balance}
+.heading-2{font-size:48px;line-height:48px;font-weight:600;text-wrap:balance}
+.heading-3{font-size:36px;line-height:40px;font-weight:600;text-wrap:balance}
+.heading-5{font-size:24px;line-height:32px;font-weight:600}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.body-2{font-size:16px;line-height:24px;font-weight:500;text-wrap:pretty}
+.body-3{font-size:16px;line-height:24px;font-weight:400;text-wrap:pretty}
+.body-5{font-size:14px;line-height:20px;font-weight:500}
+.caption-1{font-size:14px;line-height:20px;font-weight:500}
+.caption-3{font-size:12px;line-height:16px;font-weight:600}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+@media(max-width:760px){
+ .heading-1{font-size:36px;line-height:40px}
+ .heading-2{font-size:30px;line-height:36px}
+ .heading-3{font-size:24px;line-height:32px}
+}
+.wrap{max-width:1280px;margin:0 auto;padding-inline:24px}
+@media(min-width:1024px){.wrap{padding-inline:48px}}
+section{padding:96px 0;scroll-margin-top:96px}
+@media(max-width:760px){section{padding:64px 0}}
+/* floating nav (B7) */
+header{position:fixed;top:16px;inset-inline:0;z-index:60;display:flex;justify-content:center;padding-inline:16px;pointer-events:none}
+.navpill{pointer-events:auto;display:flex;align-items:center;gap:24px;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:999px;padding:8px 12px 8px 20px;max-width:100%}
+[dir="rtl"] .navpill{padding:8px 20px 8px 12px}
+.brand{display:flex;align-items:center;gap:8px;font-family:"Manrope",sans-serif;font-weight:700;color:var(--navy);white-space:nowrap}
+.brand img{height:32px;width:auto}
+nav.main{display:flex;gap:20px}
+nav.main a{font-size:14px;line-height:20px;font-weight:600;color:var(--ink);padding:4px 0;border-bottom:2px solid transparent;transition:color .3s var(--ease),border-color .3s var(--ease)}
+nav.main a:hover,nav.main a.active{color:var(--navy);border-color:var(--brass)}
+.lang{font-size:14px;font-weight:600;color:var(--navy);padding:8px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;padding:8px 12px;border-radius:999px;transition:background .3s var(--ease),transform .5s var(--ease)}
+.btn:hover{background:var(--navy2);transform:translateY(-1px)}
+.btn:active{transform:scale(.98)}
+.btn.brass{background:var(--brass);color:var(--navy)}
+.btn.brass:hover{background:#d3ba97}
+.burger{display:none;width:40px;height:40px;align-items:center;justify-content:center;font-size:24px;color:var(--navy)}
+.burger i{transition:transform .5s var(--ease)}
+.burger.open i{transform:rotate(90deg)}
+@media(max-width:960px){nav.main{display:none}.burger{display:flex}.navpill{gap:12px}}
+.mobile-menu{position:fixed;inset:0;z-index:55;background:rgba(255,255,255,.94);backdrop-filter:blur(24px);padding:120px 32px 32px;display:flex;flex-direction:column;gap:8px;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+.mobile-menu.open{opacity:1;pointer-events:auto}
+.mobile-menu a{font-size:30px;line-height:36px;font-weight:600;color:var(--navy);padding:12px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.mobile-menu.open a{opacity:1;transform:none}
+/* hero */
+.hero{padding:128px 0 64px}
+.hero h1{max-width:680px;background:linear-gradient(to left,var(--navy),#5a6a82);-webkit-background-clip:text;background-clip:text;color:transparent}
+[dir="ltr"] .hero h1{background:linear-gradient(to right,var(--navy),#5a6a82);-webkit-background-clip:text;background-clip:text}
+.hero .sub{max-width:680px;color:var(--muted);margin-top:24px;font-size:18px;line-height:28px;font-weight:500;text-wrap:pretty}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:32px}
+.hero-cta .btn{padding:12px 24px}
+.proof-line{color:var(--muted)}
+.proof-line b{color:var(--navy)}
+.hero-visual{margin-top:32px;border-radius:24px;overflow:hidden;border:1px solid var(--line)}
+.hero-visual img{width:100%;height:min(54vh,540px);object-fit:cover}
+.hero-cap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:12px 4px 0;color:var(--muted)}
+.logo-strip{margin-top:40px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0}
+.logo-strip p{color:var(--muted);margin-bottom:16px}
+.logos{display:grid;grid-template-columns:repeat(6,1fr);gap:24px 32px;align-items:center;justify-items:center}
+.logos img{height:44px;max-width:150px;width:auto;object-fit:contain;filter:grayscale(.4);opacity:.9;transition:opacity .3s var(--ease),filter .3s var(--ease)}
+.logos img:hover{filter:none;opacity:1}
+/* reveal (B7) */
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{transform:none;transition:opacity .3s}.mobile-menu a{transform:none}}
+/* section heads */
+.eyebrow{color:var(--brass);font-size:14px;line-height:20px;font-weight:600;margin-bottom:12px}
+.sec-sub{color:var(--muted);max-width:680px;margin-top:16px;font-size:18px;line-height:28px;font-weight:500}
+/* benefits */
+.benefits{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:48px}
+.card{border:1px solid var(--line);border-radius:24px;padding:32px;background:#fff;transition:transform .5s var(--ease),border-color .3s var(--ease)}
+.card:hover{transform:translateY(-4px);border-color:var(--brass)}
+.card .icon{width:48px;height:48px;border-radius:16px;background:var(--panel);display:flex;align-items:center;justify-content:center;font-size:24px;color:var(--navy);margin-bottom:16px}
+.card p{color:var(--muted);margin-top:8px}
+@media(max-width:820px){.benefits{grid-template-columns:1fr}.logos{grid-template-columns:repeat(3,1fr)}}
+/* how it works */
+.stairs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:64px;align-items:end;position:relative}
+.stair{position:relative;opacity:0;transform:translateY(48px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.stair.in{opacity:1;transform:none}
+.stair:nth-child(1){margin-bottom:128px}
+.stair:nth-child(2){margin-bottom:64px;transition-delay:.18s}
+.stair:nth-child(3){margin-bottom:0;transition-delay:.36s}
+.stair .tread{height:12px;border-radius:6px;background:var(--brass);margin-bottom:0;transform-origin:right;transform:scaleX(0);transition:transform .8s var(--ease)}
+[dir="ltr"] .stair .tread{transform-origin:left}
+.stair.in .tread{transform:scaleX(1)}
+.stair:nth-child(2) .tread{transition-delay:.3s}
+.stair:nth-child(3) .tread{transition-delay:.48s}
+.stair .body{background:var(--navy);color:#e8edf5;border-radius:0 0 24px 24px;padding:32px;min-height:220px;transition:transform .5s var(--ease)}
+.stair:hover .body{transform:translateY(-6px)}
+.stair .num{display:flex;align-items:center;gap:12px;font-size:14px;line-height:20px;font-weight:600;color:var(--brass)}
+.stair .num .dot{width:36px;height:36px;border-radius:50%;border:2px solid var(--brass);display:flex;align-items:center;justify-content:center;font-family:"Manrope",sans-serif;font-size:16px;color:#fff;flex:none}
+.stair h3{color:#fff;margin:16px 0 8px}
+.stair p{color:#b9c6da}
+@media(max-width:900px){
+ .stairs{grid-template-columns:1fr;gap:24px}
+ .stair:nth-child(1){margin-bottom:0}
+ .stair:nth-child(2){margin-bottom:0;margin-inline-start:32px}
+ .stair:nth-child(3){margin-bottom:0;margin-inline-start:64px}
+ .stair .body{min-height:0}
+}
+.stair-arrows{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:2}
+.stair-arrows path{fill:none;stroke:var(--brass);stroke-width:4.5;stroke-linecap:round;stroke-dasharray:280;stroke-dashoffset:280}
+.stair-arrows polygon,.stair-arrows circle{fill:var(--brass);opacity:0;transform-origin:center;transform-box:fill-box}
+.stairs.go .stair-arrows path{animation:arrowDraw 1s var(--ease) forwards}
+.stairs.go .stair-arrows .a2{animation-delay:.55s}
+.stairs.go .stair-arrows polygon,.stairs.go .stair-arrows circle{animation:arrowHead .45s var(--ease) forwards}
+.stairs.go .stair-arrows .h1{animation-delay:.85s}
+.stairs.go .stair-arrows .h2{animation-delay:1.4s}
+@keyframes arrowDraw{to{stroke-dashoffset:0}}
+@keyframes arrowHead{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
+@media(max-width:900px){.stair-arrows{display:none}}
+@media(prefers-reduced-motion:reduce){.stair{opacity:1;transform:none;transition:none}.stair .tread{transform:none;transition:none}.stair-arrows path{stroke-dashoffset:0;animation:none}.stair-arrows polygon{opacity:1;animation:none}}
+/* tagline reveal (B11) */
+.tagline-sec{background:var(--panel)}
+.tagline{max-width:900px;font-size:48px;line-height:56px;font-weight:600;color:var(--navy)}
+.tagline .w{opacity:.35;transition:opacity .6s var(--ease)}
+.tagline .w.on{opacity:1}
+@media(max-width:760px){.tagline{font-size:30px;line-height:40px}}
+/* products */
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:48px;align-items:start}
+.product{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:#fff;transition:transform .5s var(--ease)}
+.product:hover{transform:translateY(-4px)}
+.product img{width:100%;height:280px;object-fit:cover}
+.product .in{padding:24px 32px 32px}
+.product p{color:var(--muted);margin-top:8px}
+.product .tag{display:inline-block;background:var(--panel);color:var(--navy);border-radius:999px;padding:4px 12px;margin-bottom:12px}
+@media(max-width:820px){.products{grid-template-columns:1fr}}
+.disclaimer{margin-top:24px;border-radius:24px;background:var(--navy);color:#e8edf5;padding:32px}
+.disclaimer p{max-width:900px;font-size:18px;line-height:28px;font-weight:500}
+/* gallery filters */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:40px 0 24px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:var(--ink);transition:background .3s var(--ease),color .3s var(--ease),transform .5s var(--ease)}
+.chip:hover{border-color:var(--navy)}
+.chip:active{transform:scale(.98)}
+.chip.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gallery figure{border-radius:16px;overflow:hidden;border:1px solid var(--line);position:relative}
+.gallery img{width:100%;height:220px;object-fit:cover;transition:transform .5s var(--ease)}
+.gallery figure:hover img{transform:scale(1.04)}
+.gallery.cols-3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:640px){.gallery.cols-3{grid-template-columns:repeat(2,1fr)}}
+.gallery figcaption{position:absolute;bottom:12px;inset-inline-start:12px;background:rgba(10,25,47,.85);color:#fff;border-radius:999px;padding:4px 12px;font-size:12px;line-height:16px;font-weight:600}
+@media(max-width:960px){.gallery{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.gallery{grid-template-columns:repeat(2,1fr)}.gallery img{height:160px}}
+.gal-more-wrap{display:flex;justify-content:center;margin-top:32px}
+.gal-more{display:inline-flex;align-items:center;gap:10px;padding:14px 36px;border-radius:999px;border:0;background:var(--navy);color:#fff;cursor:pointer;position:relative;transition:transform .4s var(--ease),background .3s}
+.gal-more:hover{background:var(--navy-2);transform:translateY(-2px)}
+.gal-more:active{transform:scale(.97)}
+.gal-more::after{content:"";position:absolute;inset:0;border-radius:999px;border:2px solid var(--brass);animation:galPulse 2s var(--ease) infinite;pointer-events:none}
+@keyframes galPulse{0%{opacity:.8;transform:scale(1)}70%{opacity:0;transform:scale(1.12)}100%{opacity:0;transform:scale(1.12)}}
+.gal-more i{animation:galBounce 1.4s ease-in-out infinite}
+@keyframes galBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+.gallery figure.gal-in{animation:galIn .6s var(--ease) both}
+@keyframes galIn{from{opacity:0;transform:translateY(24px) scale(.97)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.gal-more::after,.gal-more i,.gallery figure.gal-in{animation:none}}
+/* local */
+.local{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.local img{width:100%;height:240px;object-fit:cover;border-radius:16px;border:1px solid var(--line)}
+@media(max-width:820px){.local{grid-template-columns:repeat(2,1fr)}}
+/* presence + about */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:48px}
+@media(max-width:900px){.split{grid-template-columns:1fr}}
+.countries{border-top:1px solid var(--line)}
+.countries div{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:16px 0}
+.countries b{font-size:24px;line-height:32px;font-weight:600;color:var(--navy)}
+.countries .flag{width:40px;height:27px;object-fit:cover;border-radius:4px;border:1px solid var(--line)}
+.countries .row-name{display:flex;align-items:center;gap:16px}
+.vm{border:1px solid var(--line);border-radius:24px;padding:32px;margin-bottom:24px}
+.vm p{color:var(--muted);margin-top:8px}
+.values{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.values span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-weight:600;font-size:14px;color:var(--navy)}
+/* faq */
+.faq{max-width:880px;margin-top:48px;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:start;padding:24px 0;font-size:18px;line-height:28px;font-weight:600;color:var(--navy)}
+.faq-q i{transition:transform .5s var(--ease);color:var(--brass);font-size:20px;flex:none}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .5s var(--ease)}
+.faq-a p{color:var(--muted);padding-bottom:24px;max-width:760px}
+/* final cta + contact */
+.final{background:var(--navy);color:#fff;border-radius:24px;padding:64px 48px}
+.final-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.final-logo{display:flex;justify-content:center;align-self:center}
+.final-logo img{width:min(160px,50%);height:auto;filter:brightness(0) invert(1);opacity:.92}
+@media(max-width:820px){.final-grid{grid-template-columns:1fr}.final-logo{order:-1;justify-content:flex-start}.final-logo img{width:90px;margin-inline-start:0}}
+.final h2{color:#fff;max-width:680px}
+.final p{color:#b9c6da;margin:16px 0 32px;max-width:680px;font-size:18px;line-height:28px;font-weight:500}
+.c-rows{margin-top:48px;border-top:1px solid #26395a}
+.c-row{display:grid;grid-template-columns:200px 1fr;gap:16px;padding:24px 0;border-bottom:1px solid #26395a;align-items:center}
+.c-row span{color:var(--brass);font-weight:600}
+.c-row a,.c-row p{font-size:20px;line-height:28px;font-weight:600;justify-self:end;text-align:start}
+@media(max-width:640px){.c-row{grid-template-columns:1fr}.final{padding:40px 24px}}
+footer{padding:32px 0;border-top:1px solid var(--line);color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+.foot a:hover{color:var(--navy)}
+.wa-float{position:fixed;bottom:24px;inset-inline-end:24px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;transition:transform .5s var(--ease)}
+.wa-float:hover{transform:translateY(-2px)}
+.wa-float i{font-size:28px;color:#fff}
 
+/* mobile: same shape as desktop, scaled to phone (MSR_Coder standard) */
+@media(max-width:760px){
+ .wrap{padding-inline:16px}
+ section{padding:56px 0}
+ header{top:12px;padding-inline:12px}
+ .navpill{gap:8px;padding:6px 8px 6px 14px;width:100%;justify-content:space-between}
+ [dir="rtl"] .navpill{padding:6px 14px 6px 8px}
+ .brand{gap:6px;font-size:12.5px;letter-spacing:.01em}
+ .brand img{height:28px}
+ .lang{font-size:13px;padding:4px}
+ #ctaBtn{display:none}
+ .burger{width:36px;height:36px;font-size:22px;flex:none}
+ .hero{padding:104px 0 48px}
+ .heading-1{font-size:31px;line-height:39px}
+ .heading-2{font-size:26px;line-height:34px}
+ .hero .sub,.sec-sub{font-size:16px;line-height:26px;margin-top:16px}
+ .hero-cta{margin-top:24px}
+ .hero-visual{margin-top:24px;border-radius:20px}
+ .hero-visual img{height:300px}
+ .hero-cap{font-size:12px;line-height:16px}
+ .logo-strip{margin-top:32px;padding:20px 0}
+ .logos{gap:18px 16px}
+ .logos img{height:36px;max-width:104px}
+ .benefits,.products{gap:16px;margin-top:32px}
+ .card{padding:24px;border-radius:20px}
+ .stairs{margin-top:40px;gap:20px}
+ .stair:nth-child(2){margin-inline-start:20px}
+ .stair:nth-child(3){margin-inline-start:40px}
+ .stair .body{padding:24px;border-radius:0 0 20px 20px}
+ .tagline{font-size:28px;line-height:38px}
+ .product{border-radius:20px}
+ .product img{height:220px}
+ .product .in{padding:20px}
+ .disclaimer{padding:24px;border-radius:20px}
+ .disclaimer p{font-size:16px;line-height:26px}
+ .filters{gap:6px;margin:28px 0 20px}
+ .chip{padding:7px 13px;font-size:13px}
+ .gallery{gap:10px}
+ .gallery img{height:140px}
+ .gallery figcaption{font-size:11px;padding:3px 9px;bottom:8px}
+ .local{gap:10px;margin-top:28px}
+ .local img{height:180px;border-radius:14px}
+ .split{gap:32px;margin-top:32px}
+ .countries b{font-size:20px;line-height:28px}
+ .countries .flag{width:36px;height:24px}
+ .vm{padding:24px;border-radius:20px}
+ .faq{margin-top:32px}
+ .faq-q{font-size:16px;line-height:24px;padding:20px 0}
+ .final{padding:36px 20px;border-radius:20px}
+ .final-grid{gap:20px}
+ .final-logo{justify-content:center}
+ .final-logo img{width:110px}
+ .final p{font-size:16px;line-height:26px;margin:12px 0 8px}
+ .c-rows{margin-top:32px}
+ .c-row{gap:4px;padding:18px 0}
+ .c-row a,.c-row p{justify-self:start;font-size:18px;line-height:26px;word-break:break-word}
+ .wa-float{width:52px;height:52px;bottom:18px;inset-inline-end:18px}
+ .mobile-menu{padding:104px 24px 24px}
+ .mobile-menu a{font-size:26px;line-height:34px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" id="skipLink">تخطي إلى المحتوى</a>
+<header><div class="navpill">
+ <a class="brand" href="#top"><img src="/logo.png" alt="Big House Pharma"><span>BIG HOUSE PHARMA</span></a>
+ <nav class="main" id="nav" aria-label="Main"></nav>
+ <button class="lang" id="langBtn" type="button"></button>
+ <a class="btn brass button-sm" id="ctaBtn" href="https://wa.me/201000412119" target="_blank" rel="noopener"></a>
+ <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><i class="ph ph-list"></i></button>
+</div></header>
+<div class="mobile-menu" id="mobileMenu"></div>
+
+<main id="main">
+<div class="hero" id="top"><div class="wrap">
+ <p class="eyebrow" id="eyebrow"></p>
+ <h1 class="heading-1" id="heroTitle"></h1>
+ <p class="sub" id="heroSub"></p>
+ <div class="hero-cta">
+  <p class="proof-line body-5" id="proofLine"></p>
+ </div>
+ <figure class="hero-visual">
+  <img src="/images/hero-hq.jpg" alt="حوائط بانيلات ونوافذ رؤية في ممر غرفة نظيفة من تنفيذ بيج هاوس فارما">
+ </figure>
+ <div class="hero-cap caption-1"><span id="heroCap"></span><span dir="ltr">BIG HOUSE PHARMA</span></div>
+ <div class="logo-strip">
+  <p class="caption-1" id="trustedBy"></p>
+  <div class="logos" id="logos"></div>
+ </div>
+</div></div>
+
+<section id="benefits"><div class="wrap reveal">
+ <p class="eyebrow" id="benEyebrow"></p>
+ <h2 class="heading-2" id="benTitle"></h2>
+ <p class="sec-sub" id="benSub"></p>
+ <div class="benefits" id="benGrid"></div>
+</div></section>
+
+<section style="background:var(--panel)"><div class="wrap reveal">
+ <p class="eyebrow" id="howEyebrow"></p>
+ <h2 class="heading-2" id="howTitle"></h2>
+ <div class="stairs" id="steps"></div>
+</div></section>
+
+<section class="tagline-sec"><div class="wrap">
+ <p class="tagline" id="tagline"></p>
+</div></section>
+
+<section id="products"><div class="wrap reveal">
+ <p class="eyebrow" id="prodEyebrow"></p>
+ <h2 class="heading-2" id="prodTitle"></h2>
+ <p class="sec-sub" id="prodSub"></p>
+ <div class="products" id="prodGrid"></div>
+ <div class="disclaimer"><p id="disclaimer"></p></div>
+</div></section>
+
+<section id="projects" style="background:var(--panel)"><div class="wrap reveal">
+ <p class="eyebrow" id="projEyebrow"></p>
+ <h2 class="heading-2" id="projTitle"></h2>
+ <p class="sec-sub" id="projSub"></p>
+ <div class="filters" id="filters" role="tablist"></div>
+ <div class="gallery" id="gallery"></div>
+ <div class="gal-more-wrap"><button class="gal-more button-md" id="galMore" type="button"></button></div>
+</div></section>
+
+<section><div class="wrap reveal">
+ <p class="eyebrow" id="localEyebrow"></p>
+ <h2 class="heading-2" id="localTitle"></h2>
+ <p class="sec-sub" id="localDesc"></p>
+ <div class="local" id="localGrid"></div>
+</div></section>
+
+<section id="about" style="background:var(--panel)"><div class="wrap reveal">
+ <p class="eyebrow" id="aboutEyebrow"></p>
+ <h2 class="heading-2" id="aboutTitle"></h2>
+ <div class="split">
+  <div>
+   <p class="body-2" id="aboutText" style="font-size:18px;line-height:32px"></p>
+   <div class="countries" id="countries" style="margin-top:40px"></div>
+  </div>
+  <div id="vm"></div>
+ </div>
+</div></section>
+
+<section id="faq"><div class="wrap reveal">
+ <p class="eyebrow" id="faqEyebrow"></p>
+ <h2 class="heading-2" id="faqTitle"></h2>
+ <div class="faq" id="faqList"></div>
+</div></section>
+
+<section id="contact" style="padding-top:0"><div class="wrap reveal">
+ <div class="final">
+  <div class="final-grid"><div>
+  <h2 class="heading-2" id="finalTitle"></h2>
+  <p id="finalSub"></p>
+  </div><div class="final-logo"><img src="/logo.png" alt="Big House Pharma"></div></div>
+  <div class="c-rows" id="contactRows"></div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap foot body-5">
+ <span style="display:flex;align-items:center;gap:8px"><img src="/logo.png" alt="" style="height:32px"><b style="color:var(--navy)">BIG HOUSE PHARMA</b></span>
+ <span>© 2026 Big House Pharma</span>
+ <span style="display:flex;gap:24px"><a href="/privacy.html" id="privacyLink"></a><a href="/terms.html" id="termsLink"></a></span>
+</div></footer>
+
+<a class="wa-float" href="https://wa.me/201000412119" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+
+<script>
+const CONTENT = {
+  "en": {
+    "nav": {
+      "about": "About Us",
+      "services": "Services",
+      "products": "Products",
+      "projects": "Projects",
+      "contact": "Contact"
+    },
+    "hero": {
+      "subtitle": "ENGINEERING | SUPPLY | INSTALLATION | MAINTENANCE",
+      "tagline": "Building Controlled Environments with Quality, Precision & Trust.",
+      "cta": "Contact Us"
+    },
+    "about": {
+      "title": "Building Reliable Clean Room Solutions",
+      "text": "BIG HOUSE PHARMA is a specialized engineering company delivering comprehensive Clean Room Solutions for pharmaceutical, healthcare, biotechnology, food, and cosmetics industries. We provide integrated supply, installation, maintenance, and renovation services, sourcing materials through a trusted network of local and international suppliers to match each project's specifications and budget. Driven by engineering excellence and precision, we proudly serve leading manufacturers across Egypt, and contribute to projects in Saudi Arabia, Iraq, Morocco, and Argentina."
+    },
+    "visionMission": {
+      "visionTitle": "Vision",
+      "visionText": "To become one of the region's most trusted providers of Clean Room Solutions by delivering innovative engineering, exceptional quality, and long-term value to our clients.",
+      "missionTitle": "Mission",
+      "missionText": "To deliver integrated Clean Room Solutions through engineering expertise, high-quality materials, professional execution, and flexible sourcing that meet each client's operational needs.",
+      "valuesTitle": "Core Values",
+      "values": [
+        "Engineering Excellence",
+        "Quality",
+        "Integrity",
+        "Reliability",
+        "Innovation",
+        "Customer Focus"
+      ]
+    },
+    "services": {
+      "title": "Our Services",
+      "items": [
+        {
+          "title": "Engineering Consultation",
+          "desc": "Professional engineering support and technical consultation."
+        },
+        {
+          "title": "Material Supply",
+          "desc": "Supplying clean room materials from trusted local and international sources."
+        },
+        {
+          "title": "Installation",
+          "desc": "Professional installation by experienced technical teams."
+        },
+        {
+          "title": "Maintenance",
+          "desc": "Preventive and corrective maintenance services."
+        },
+        {
+          "title": "Renovation",
+          "desc": "Upgrading and modernizing existing clean room facilities."
+        },
+        {
+          "title": "Project Support",
+          "desc": "Technical support throughout all project phases."
+        }
+      ]
+    },
+    "products": {
+      "title": "Our Products",
+      "items": [
+        {
+          "title": "Partition Systems",
+          "desc": "Insulated sandwich panels engineered for hygienic, controlled environments."
+        },
+        {
+          "title": "Clean Room Doors",
+          "desc": "Airtight doors built for durability and contamination control."
+        },
+        {
+          "title": "Flush Vision Windows",
+          "desc": "Seamless observation windows that preserve wall integrity."
+        },
+        {
+          "title": "Profiles & Accessories",
+          "desc": "Aluminum & corner profiles, door hardware, sealants, and fittings."
+        }
+      ],
+      "disclaimer": "Flexible Material Solutions: We offer flexible sourcing through qualified local and international suppliers for the optimum balance of quality, performance, and budget — never limited to a single manufacturer."
+    },
+    "localProducts": {
+      "title": "Our Local Products",
+      "desc": "Discover our range of high-quality local products engineered for clean room environments."
+    },
+    "whyUs": {
+      "title": "Why BIG HOUSE PHARMA",
+      "items": [
+        "Integrated Clean Room Solutions",
+        "Engineering Expertise",
+        "Flexible Material Sourcing",
+        "Local & International Supply Network",
+        "Professional Installation",
+        "Reliable Maintenance Services",
+        "Quality-Driven Execution",
+        "Tailored Project Solutions",
+        "Regional & International Experience",
+        "Trusted by Leading Pharmaceutical Manufacturers"
+      ]
+    },
+    "projects": {
+      "title": "Projects & Clients",
+      "trustedBy": "Trusted By",
+      "showMore": "Show More",
+      "showLess": "Show Less"
+    },
+    "presence": {
+      "title": "Our Presence",
+      "subtitle": "Countries we have served",
+      "countries": [
+        "Egypt",
+        "Saudi Arabia",
+        "Iraq",
+        "Morocco",
+        "Argentina"
+      ],
+      "text": "Proudly serving leading pharmaceutical manufacturers and healthcare organizations through reliable Clean Room Solutions."
+    },
+    "contact": {
+      "title": "Let's Build Better Clean Rooms Together",
+      "address": "501 El-Majd, El-Obour, Al-Qalyubia, Egypt",
+      "phone": "+201000412119",
+      "email": "bighouse439@gmail.com",
+      "slogan": "Your Trusted Partner for Complete Clean Room Solutions.",
+      "whatsapp": "WhatsApp Now"
+    }
+  },
+  "ar": {
+    "nav": {
+      "about": "من نحن",
+      "services": "خدماتنا",
+      "products": "منتجاتنا",
+      "projects": "مشاريعنا",
+      "contact": "تواصل معنا"
+    },
+    "hero": {
+      "subtitle": "الهندسة | التوريد | التركيب | الصيانة",
+      "tagline": "نبني بيئات تشغيل يحكمها الالتزام بالجودة والدقة والثقة.",
+      "cta": "تواصل معنا"
+    },
+    "about": {
+      "title": "نبني بيئات تشغيل موثوقة",
+      "text": "بيج هاوس فارما شركة هندسية متخصصة في تقديم حلول متكاملة للغرف النظيفة تخدم قطاعات الأدوية والرعاية الصحية والتكنولوجيا الحيوية والأغذية ومستحضرات التجميل. نقدم خدمات متكاملة من التوريد والتركيب والصيانة والتطوير، عبر شبكة من الموردين المحليين والدوليين بما يتناسب مع مواصفات المشروع وميزانيته. بخبرة هندسية ودقة عالية، نخدم كبرى المصنعين في مصر، ونساهم في مشروعات بالمملكة العربية السعودية والعراق والمغرب والأرجنتين."
+    },
+    "visionMission": {
+      "visionTitle": "الرؤية",
+      "visionText": "أن نكون من أكثر الشركات ثقة في مجال حلول الغرف النظيفة على مستوى المنطقة، من خلال تقديم حلول هندسية مبتكرة تحقق أعلى مستويات الجودة والقيمة لعملائنا.",
+      "missionTitle": "الرسالة",
+      "missionText": "تقديم حلول متكاملة للغرف النظيفة تعتمد على الخبرة الهندسية، وجودة الخامات، والتنفيذ الاحترافي، والمرونة في توفير الحلول بما يلبي احتياجات كل مشروع.",
+      "valuesTitle": "القيم الأساسية",
+      "values": [
+        "التميز الهندسي",
+        "الجودة",
+        "المصداقية",
+        "الاعتمادية",
+        "الابتكار",
+        "التركيز على العميل"
+      ]
+    },
+    "services": {
+      "title": "خدماتنا",
+      "items": [
+        {
+          "title": "الاستشارات الهندسية",
+          "desc": "دعم هندسي واستشارات فنية احترافية."
+        },
+        {
+          "title": "توريد الخامات",
+          "desc": "توريد خامات من مصادر محلية ودولية موثوقة."
+        },
+        {
+          "title": "التركيب",
+          "desc": "تنفيذ التركيب بواسطة فرق فنية ذات خبرة."
+        },
+        {
+          "title": "الصيانة",
+          "desc": "خدمات الصيانة الوقائية والتصحيحية."
+        },
+        {
+          "title": "التجديد",
+          "desc": "تطوير وتحديث الغرف النظيفة القائمة."
+        },
+        {
+          "title": "الدعم الفني للمشروعات",
+          "desc": "دعم فني في جميع مراحل المشروع."
+        }
+      ]
+    },
+    "products": {
+      "title": "منتجاتنا",
+      "items": [
+        {
+          "title": "أنظمة الحوائط الفاصلة",
+          "desc": "بانيلات ساندوتش معزولة للبيئات المتحكم بها."
+        },
+        {
+          "title": "أبواب الغرف النظيفة",
+          "desc": "أبواب محكمة للمتانة والتحكم في التلوث."
+        },
+        {
+          "title": "نوافذ الرؤية المسطحة",
+          "desc": "نوافذ رؤية تحافظ على تكامل الحائط."
+        },
+        {
+          "title": "بروفايلات وإكسسوارات",
+          "desc": "قطاعات ومقاطع الألومنيوم والزوايا، إكسسوارات ومستلزمات الأبواب، المواد المانعة للتسرب."
+        }
+      ],
+      "disclaimer": "حلول مرنة في الخامات: نوفر خيارات توريد مرنة من موردين محليين ودوليين مؤهلين لتحقيق التوازن الأمثل بين الجودة والأداء والتكلفة، دون التقيد بعلامة تجارية واحدة."
+    },
+    "localProducts": {
+      "title": "منتجاتنا المحلية",
+      "desc": "اكتشف مجموعتنا من المنتجات المحلية عالية الجودة المصممة لبيئات الغرف النظيفة."
+    },
+    "whyUs": {
+      "title": "لماذا بيج هاوس فارما",
+      "items": [
+        "حلول متكاملة للغرف النظيفة",
+        "خبرة هندسية متخصصة",
+        "مرونة في توفير الخامات",
+        "شبكة موردين محلية ودولية",
+        "تنفيذ احترافي",
+        "خدمات صيانة موثوقة",
+        "الالتزام بمعايير الجودة",
+        "حلول مصممة لكل مشروع",
+        "خبرة داخل وخارج مصر",
+        "ثقة كبرى شركات الأدوية"
+      ]
+    },
+    "projects": {
+      "title": "المشاريع والعملاء",
+      "trustedBy": "موثوق من",
+      "showMore": "عرض المزيد",
+      "showLess": "عرض أقل"
+    },
+    "presence": {
+      "title": "حضورنا",
+      "subtitle": "الدول التي خدمناها",
+      "countries": [
+        "مصر",
+        "السعودية",
+        "العراق",
+        "المغرب",
+        "الأرجنتين"
+      ],
+      "text": "نفخر بخدمة كبرى شركات الأدوية ومؤسسات الرعاية الصحية من خلال حلول غرف نظيفة موثوقة."
+    },
+    "contact": {
+      "title": "لنبني معًا غرفًا نظيفة أفضل",
+      "address": "501 المجد، العبور، القليوبية، مصر",
+      "phone": "+201000412119",
+      "email": "bighouse439@gmail.com",
+      "slogan": "شريكك الموثوق لحلول الغرف النظيفة المتكاملة.",
+      "whatsapp": "تواصل عبر واتساب"
+    }
+  }
+};
+const CLIENTS = [["AstraZeneca", "/clients/AstraZeneca.png"], ["Eva Pharma", "/clients/Eva_pharma.png"], ["Rameda", "/clients/Rameda.jpeg"], ["ArabcoMed", "/clients/ArabcoMed.png"], ["القاهرة للأدوية", "/clients/CairoPharmaceuticals.jpg"], ["Eipico", "/clients/Eipico.jpeg"], ["Chemipharm", "/clients/Chemipharm.png"], ["CID", "/clients/CID.jpeg"], ["MUP", "/clients/MUP.png"], ["ArtPharma", "/clients/ArtPharma.png"], ["Ateco", "/clients/ateco.png"], ["Hochster", "/clients/hochster.png"], ["Badr Pharma", "/clients/badrpharma.png"], ["Horus Pharma", "/clients/horuspharma.jpeg"], ["Lilly", "/clients/lilly.jpeg"], ["Panax Pharma", "/clients/panaxpharma.jpg"], ["Sidco Pharma", "/clients/sidcopharma.png"]];
+const CATS = {
+ "doors": [1,2,9,10,11,12,13,14,18,21,28,31,34,38,40,42,43,48,51,55],
+ "panels": [4,15,19,26,32],
+ "windows": [27,36,39,45,52,54],
+ "corridors": [3,17,20,22,23,24,25,44,46,47,49,50,53,56],
+ "rooms": [5,8,29,33,35,37,41],
+ "details": [6,7,16,30]
+}
+;
+const CAT_LABELS = {
+ ar:{all:"كل الشغل",doors:"أبواب",panels:"حوائط وبانيلات",windows:"نوافذ رؤية",corridors:"ممرات",rooms:"قاعات تشغيل",details:"تفاصيل وبروفايلات"},
+ en:{all:"All work",doors:"Doors",panels:"Panels and partitions",windows:"Vision windows",corridors:"Corridors",rooms:"Production rooms",details:"Details and profiles"}
+};
+const PRODUCT_CARDS = [
+ {img:"/images/image19.jpg",cat:"panels"},
+ {img:"/images/image42.jpg",cat:"doors"},
+ {img:"/images/image54.jpg",cat:"windows"},
+ {img:"/images/image7.jpg",cat:"details"}
+];
+const LOCAL_IMGS = ["/images/local_product1.jpg","/images/image42.jpg","/images/image18.jpg","/images/image21.jpg","/images/local_product5.jpg","/images/image29.jpg","/images/local_product7.jpg","/images/local_product8.jpg"];
+const LOCAL_CATS = ["doors","doors","doors","doors","doors","rooms","doors","corridors"];
+let lang = localStorage.getItem("app_lang") === "en" ? "en" : "ar";
+let filter = "all";
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+const COPY = {
+ ar:{
+  eyebrow:"بيج هاوس فارما، العبور، مصر",
+  heroTitle:"غرف نظيفة جاهزة للتشغيل لشركات الأدوية والرعاية الصحية",
+  heroSub:"هندسة وتوريد وتركيب وصيانة من جهة واحدة، بخامات من موردين محليين ودوليين تختارها حسب مواصفات مشروعك وميزانيته، من غير ما تتقيد بعلامة تجارية واحدة.",
+  cta:"كلمنا واتساب",
+  proof:"شغلنا شغال فعلًا عند <b>17</b> شركة أدوية، وفي <b>5</b> دول منها مصر والسعودية والعراق.",
+  heroCap:"حوائط بانيلات ونوافذ رؤية من تنفيذنا",
+  benEyebrow:"ليه بيج هاوس", benTitle:"جهة واحدة مسؤولة عن الغرفة كلها",
+  benSub:"بدل ما توزع الشغل بين مورد ومقاول وصيانة، بتتعامل مع فريق هندسي واحد من أول الاستشارة لحد ما بعد التشغيل.",
+  benefits:[
+   ["ph-blueprint","تصميم على مقاس مشروعك","استشارات هندسية وفنية قبل ما تصرف جنيه واحد على الخامات، عشان المواصفة تطلع صح من الأول."],
+   ["ph-package","خامات من غير قيد علامة واحدة","توريد محلي ودولي مرن يوازن بين الجودة والأداء والتكلفة، حسب مواصفات مشروعك وميزانيته."],
+   ["ph-wrench","تركيب بفرق عندها خبرة","تنفيذ التركيب بواسطة فرق فنية ذات خبرة في بيئات الغرف النظيفة ومتطلباتها."],
+   ["ph-shield-check","صيانة وتجديد بعد التشغيل","صيانة وقائية وتصحيحية، وتطوير وتحديث الغرف النظيفة القائمة بدل ما تبدأ من الصفر."]
+  ],
+  howEyebrow:"طريقة الشغل", howTitle:"ثلاث خطوات من الفكرة للتشغيل",
+  steps:[
+   ["الخطوة الأولى","استشارة وهندسة","بنفهم طبيعة التشغيل عندك والمواصفات المطلوبة، ونقترح الحل الهندسي المناسب."],
+   ["الخطوة الثانية","توريد وتركيب","بنوفر الخامات من شبكة موردين محليين ودوليين، ونركبها بفرق فنية ذات خبرة."],
+   ["الخطوة الثالثة","صيانة ودعم","دعم فني في جميع مراحل المشروع، وصيانة وقائية وتصحيحية بعد ما تشتغل."]
+  ],
+  tagline:"نبني بيئات تشغيل يحكمها الالتزام بالجودة والدقة والثقة، من أول بانيل لآخر باب.",
+  prodEyebrow:"منتجاتنا", prodTitle:"المنتج اللي في الصورة هو اللي بيتركب",
+  prodSub:"كل صورة تحت من شغل منفذ فعلًا، مصنفة حسب نوعها عشان تشوف بنفسك مستوى التشطيب.",
+  projEyebrow:"شغل منفذ", projTitle:"صور من مواقع حقيقية",
+  projSub:"صنفنا الصور حسب نوع الشغل. اختار تصنيف وشوف الأبواب أو الحوائط أو النوافذ لوحدها.",
+  localEyebrow:"منتجات محلية", localTitle:"أبواب ومنتجات من تصنيع محلي",
+  aboutEyebrow:"من نحن", faqEyebrow:"أسئلة شائعة", faqTitle:"قبل ما تكلمنا",
+  faqs:[
+   ["بتشتغلوا في قطاعات إيه؟","الأدوية والرعاية الصحية والتكنولوجيا الحيوية والأغذية ومستحضرات التجميل، وهي القطاعات اللي الغرف النظيفة فيها جزء أساسي من التشغيل."],
+   ["لازم أشتري خامات من علامة تجارية معينة؟","لا. بنوفر خيارات توريد مرنة من موردين محليين ودوليين مؤهلين، عشان نوازن بين الجودة والأداء والتكلفة من غير التقيد بعلامة واحدة."],
+   ["عندي غرفة نظيفة قائمة، تقدروا تطوروها؟","أيوه، التجديد جزء من شغلنا: تطوير وتحديث الغرف النظيفة القائمة، بالإضافة للصيانة الوقائية والتصحيحية."],
+   ["بتشتغلوا بره مصر؟","خدمنا مشروعات في مصر والسعودية والعراق والمغرب والأرجنتين، والمقر الرئيسي في العبور بالقليوبية."],
+   ["إيه المنتجات اللي بتوفرها؟","أنظمة حوائط فاصلة ببانيلات ساندوتش معزولة، أبواب غرف نظيفة محكمة، نوافذ رؤية مسطحة، وبروفايلات وإكسسوارات ألومنيوم ومواد مانعة للتسرب."],
+   ["أبدأ إزاي؟","كلمنا واتساب أو ابعتلنا إيميل بطبيعة المشروع، وهنبدأ باستشارة هندسية وفنية قبل أي التزام بالتوريد أو التركيب."]
+  ],
+  finalTitle:"لنبني معًا غرفًا نظيفة أفضل",
+  finalSub:"ابعت طبيعة مشروعك على واتساب، وهنرد عليك بالخطوة الهندسية الأولى.",
+  labels:["الهاتف وواتساب","البريد الإلكتروني","العنوان"],
+  privacy:"الخصوصية", terms:"الشروط", skip:"تخطي إلى المحتوى", more:"عرض المزيد"
+ },
+ en:{
+  eyebrow:"Big House Pharma, El Obour, Egypt",
+  heroTitle:"Clean rooms ready to run for pharma and healthcare",
+  heroSub:"Engineering, supply, installation and maintenance from one team, with materials sourced locally and internationally to fit your project specification and budget, never tied to a single manufacturer.",
+  cta:"Chat on WhatsApp",
+  proof:"Our work already runs inside <b>17</b> pharmaceutical companies, across <b>5</b> countries including Egypt, Saudi Arabia and Iraq.",
+  heroCap:"Partition panels and vision windows from our own installations",
+  benEyebrow:"Why Big House", benTitle:"One team accountable for the whole room",
+  benSub:"Instead of splitting the work between a supplier, a contractor and a maintenance crew, you deal with one engineering team from the first consultation to after go live.",
+  benefits:[
+   ["ph-blueprint","Designed around your project","Engineering and technical consultation before you spend anything on materials, so the specification is right the first time."],
+   ["ph-package","Materials without a single brand lock in","Flexible local and international sourcing that balances quality, performance and cost against your specification and budget."],
+   ["ph-wrench","Installed by experienced crews","Installation carried out by technical teams experienced in clean room environments and their requirements."],
+   ["ph-shield-check","Maintained and renewed after go live","Preventive and corrective maintenance, plus renovation of existing clean rooms instead of starting over."]
+  ],
+  howEyebrow:"How it works", howTitle:"Three steps from idea to operation",
+  steps:[
+   ["Step one","Consult and engineer","We understand your operation and the required specification, then propose the right engineering solution."],
+   ["Step two","Supply and install","Materials come from our local and international supplier network and are installed by experienced crews."],
+   ["Step three","Maintain and support","Technical support through every project phase, with preventive and corrective maintenance after go live."]
+  ],
+  tagline:"Building controlled environments governed by quality, precision and trust, from the first panel to the last door.",
+  prodEyebrow:"Our products", prodTitle:"The product in the photo is what gets installed",
+  prodSub:"Every photo below is from completed work, classified by type so you can judge the finishing level yourself.",
+  projEyebrow:"Completed work", projTitle:"Photos from real sites",
+  projSub:"We classified the photos by type of work. Pick a category and view doors, panels or windows on their own.",
+  localEyebrow:"Local products", localTitle:"Doors and products made locally",
+  aboutEyebrow:"About us", faqEyebrow:"FAQ", faqTitle:"Before you call us",
+  faqs:[
+   ["Which sectors do you serve?","Pharmaceuticals, healthcare, biotechnology, food and cosmetics, the sectors where clean rooms are part of daily operation."],
+   ["Do I have to buy materials from one brand?","No. We offer flexible sourcing through qualified local and international suppliers, balancing quality, performance and budget without being limited to a single manufacturer."],
+   ["Can you upgrade an existing clean room?","Yes. Renovation is part of our work: upgrading and modernizing existing clean room facilities, alongside preventive and corrective maintenance."],
+   ["Do you work outside Egypt?","We have served projects in Egypt, Saudi Arabia, Iraq, Morocco and Argentina. Our head office is in El Obour, Al Qalyubia."],
+   ["Which products do you supply?","Insulated sandwich panel partition systems, airtight clean room doors, flush vision windows, and aluminum profiles, accessories and sealants."],
+   ["How do I start?","Message us on WhatsApp or email us about your project, and we start with engineering and technical consultation before any supply or installation commitment."]
+  ],
+  finalTitle:"Let's build better clean rooms together",
+  finalSub:"Send us a few lines about your project on WhatsApp and we will reply with the first engineering step.",
+  labels:["Phone and WhatsApp","Email","Address"],
+  privacy:"Privacy", terms:"Terms", skip:"Skip to content", more:"Show more"
+ }
+};
+
+let galShown = 0;
+function galCols(items){ const w = innerWidth; if(w<=640) return 2; if(w<=960) return 3; return items.length<=6 ? 3 : 4; }
+function renderGallery(append){
+ const labels = CAT_LABELS[lang];
+ const items = filter === "all"
+   ? Object.entries(CATS).flatMap(([cat,nums])=>nums.map(n=>[n,cat])).sort((a,b)=>a[0]-b[0])
+   : CATS[filter].map(n=>[n,filter]);
+ const batch = galCols(items) * 4;
+ if(!append) galShown = batch; else galShown += batch;
+ const visible = items.slice(0, galShown);
+ $("gallery").innerHTML = visible.map(([n,cat],i)=>
+  `<figure class="${append && i>=galShown-batch ? "gal-in" : ""}" style="animation-delay:${append ? Math.min((i-(galShown-batch))*40,600) : 0}ms"><img src="/images/image${n}.jpg" alt="${esc(labels[cat])} ${n}" loading="lazy"><figcaption>${esc(labels[cat])}</figcaption></figure>`).join("");
+ document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("active",c.dataset.cat===filter));
+ $("gallery").classList.toggle("cols-3", items.length<=6);
+ const more = $("galMore");
+ more.style.display = galShown < items.length ? "" : "none";
+ more.innerHTML = `${esc(COPY[lang].more)} <i class="ph ph-caret-down"></i>`;
+}
+$("galMore").addEventListener("click", ()=>renderGallery(true));
+
+let tagObserver;
+function renderTagline(text){
+ $("tagline").innerHTML = text.split(" ").map(w=>`<span class="w">${esc(w)}</span>`).join(" ");
+ const words = [...document.querySelectorAll("#tagline .w")];
+ if (matchMedia("(prefers-reduced-motion: reduce)").matches){ words.forEach(w=>w.classList.add("on")); return; }
+ if (tagObserver) tagObserver.disconnect();
+ tagObserver = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+   if(!e.isIntersecting) return;
+   words.forEach((w,i)=>setTimeout(()=>w.classList.add("on"), i*90));
+   tagObserver.disconnect();
+  });
+ },{threshold:.35});
+ tagObserver.observe($("tagline"));
+}
+
+function render(){
+ const t = CONTENT[lang], c = COPY[lang], ar = lang==="ar";
+ document.documentElement.lang = lang;
+ document.documentElement.dir = ar ? "rtl" : "ltr";
+ localStorage.setItem("app_lang", lang);
+ $("skipLink").textContent = c.skip;
+ $("langBtn").textContent = ar ? "English" : "العربية";
+ const navItems = [["#benefits",t.nav.about],["#products",t.nav.products],["#projects",t.nav.projects],["#about",ar?"الشركة":"Company"],["#faq",ar?"الأسئلة":"FAQ"],["#contact",t.nav.contact]];
+ $("nav").innerHTML = navItems.map(([h,x])=>`<a href="${h}">${esc(x)}</a>`).join("");
+ $("mobileMenu").innerHTML = navItems.map(([h,x],i)=>`<a href="${h}" style="transition-delay:${i*60}ms">${esc(x)}</a>`).join("");
+ $("ctaBtn").textContent = c.cta;
+ $("eyebrow").textContent = c.eyebrow;
+ $("heroTitle").innerHTML = c.heroTitle;
+ $("heroSub").textContent = c.heroSub;
+ $("proofLine").innerHTML = c.proof;
+ $("heroCap").textContent = c.heroCap;
+ $("trustedBy").textContent = t.projects.trustedBy + (ar ? " كبرى شركات الأدوية" : " leading pharmaceutical manufacturers");
+ $("logos").innerHTML = CLIENTS.map(([name,src])=>`<img src="${src}" alt="${esc(name)}" loading="lazy">`).join("");
+ $("benEyebrow").textContent = c.benEyebrow; $("benTitle").textContent = c.benTitle; $("benSub").textContent = c.benSub;
+ $("benGrid").innerHTML = c.benefits.map(([icon,title,desc])=>
+  `<article class="card"><div class="icon"><i class="ph ${icon}"></i></div><h3 class="heading-6">${esc(title)}</h3><p class="body-3">${esc(desc)}</p></article>`).join("");
+ $("howEyebrow").textContent = c.howEyebrow; $("howTitle").textContent = c.howTitle;
+ $("steps").innerHTML = c.steps.map(([num,title,desc],i)=>
+  `<article class="stair"><div class="tread"></div><div class="body"><p class="num">${esc(num)}</p><h3 class="heading-5">${esc(title)}</h3><p class="body-3">${esc(desc)}</p></div></article>`).join("")
+  + `<svg class="stair-arrows" viewBox="0 0 1200 360" preserveAspectRatio="none" aria-hidden="true">
+      <circle class="h1" cx="830" cy="0" r="7"/>
+      <path class="a1" d="M 830 0 Q 762 -78 700 50"/>
+      <polygon class="h1" points="700,54 722,34 700,24"/>
+      <circle class="h2" cx="422" cy="64" r="7"/>
+      <path class="a2" d="M 422 64 Q 354 -14 292 114"/>
+      <polygon class="h2" points="292,118 314,98 292,88"/>
+    </svg>`;
+ const stairsBox = $("steps");
+ const goIO = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){stairsBox.classList.add("go");goIO.disconnect();}}),{threshold:.2});
+ goIO.observe(stairsBox);
+ const stairIO = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");stairIO.unobserve(e.target);}}),{threshold:.25});
+ document.querySelectorAll(".stair").forEach(el=>stairIO.observe(el));
+ renderTagline(c.tagline);
+ $("prodEyebrow").textContent = c.prodEyebrow; $("prodTitle").textContent = c.prodTitle; $("prodSub").textContent = c.prodSub;
+ $("prodGrid").innerHTML = t.products.items.map((p,i)=>
+  `<article class="product"><img src="${PRODUCT_CARDS[i].img}" alt="${esc(p.title)}" loading="lazy"><div class="in"><span class="tag caption-3">${esc(CAT_LABELS[lang][PRODUCT_CARDS[i].cat])}</span><h3 class="heading-5">${esc(p.title)}</h3><p class="body-3">${esc(p.desc)}</p></div></article>`).join("");
+ $("disclaimer").textContent = t.products.disclaimer;
+ $("projEyebrow").textContent = c.projEyebrow; $("projTitle").textContent = c.projTitle; $("projSub").textContent = c.projSub;
+ $("filters").innerHTML = ["all",...Object.keys(CATS)].map(cat=>{
+   const count = cat==="all" ? 56 : CATS[cat].length;
+   return `<button class="chip" type="button" data-cat="${cat}">${esc(CAT_LABELS[lang][cat])}</button>`;
+ }).join("");
+ document.querySelectorAll(".chip").forEach(ch=>ch.addEventListener("click",()=>{filter=ch.dataset.cat;renderGallery();}));
+ renderGallery();
+ $("localEyebrow").textContent = c.localEyebrow; $("localTitle").textContent = c.localTitle; $("localDesc").textContent = t.localProducts.desc;
+ $("localGrid").innerHTML = LOCAL_IMGS.map((s,i)=>`<img src="${s}" alt="${esc(CAT_LABELS[lang][LOCAL_CATS[i]])} ${i+1}" loading="lazy">`).join("");
+ $("aboutEyebrow").textContent = c.aboutEyebrow; $("aboutTitle").textContent = t.about.title; $("aboutText").textContent = t.about.text;
+ const flagCodes = ["eg","sa","iq","ma","ar"];
+ $("countries").innerHTML = `<p class="eyebrow" style="margin-bottom:8px">${esc(t.presence.subtitle)}</p>` +
+  t.presence.countries.map((x,i)=>`<div><span class="row-name"><img class="flag" src="/flags/${flagCodes[i]}.png" alt="${esc(x)}"><b>${esc(x)}</b></span></div>`).join("");
+ const vm = t.visionMission;
+ $("vm").innerHTML =
+  `<div class="vm"><h3 class="heading-6">${esc(vm.visionTitle)}</h3><p class="body-3">${esc(vm.visionText)}</p></div>
+   <div class="vm"><h3 class="heading-6">${esc(vm.missionTitle)}</h3><p class="body-3">${esc(vm.missionText)}</p></div>
+   <div class="vm"><h3 class="heading-6">${esc(vm.valuesTitle)}</h3><div class="values">${vm.values.map(v=>`<span>${esc(v)}</span>`).join("")}</div></div>`;
+ $("faqEyebrow").textContent = c.faqEyebrow; $("faqTitle").textContent = c.faqTitle;
+ $("faqList").innerHTML = c.faqs.map(([q,a])=>
+  `<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>${esc(q)}</span><i class="ph ph-plus"></i></button><div class="faq-a"><p class="body-3">${esc(a)}</p></div></div>`).join("");
+ document.querySelectorAll(".faq-item").forEach(item=>{
+  const btn = item.querySelector(".faq-q"), panel = item.querySelector(".faq-a");
+  btn.addEventListener("click",()=>{
+   const open = item.classList.toggle("open");
+   btn.setAttribute("aria-expanded", open);
+   panel.style.maxHeight = open ? panel.scrollHeight + "px" : "0";
+  });
+ });
+ $("faqSchema").textContent = JSON.stringify({"@context":"https://schema.org","@type":"FAQPage",
+  mainEntity:c.faqs.map(([q,a])=>({"@type":"Question",name:q,acceptedAnswer:{"@type":"Answer",text:a}}))});
+ $("finalTitle").textContent = c.finalTitle; $("finalSub").textContent = c.finalSub;
+ $("contactRows").innerHTML =
+  `<div class="c-row"><span>${c.labels[0]}</span><a href="https://wa.me/201000412119" target="_blank" rel="noopener" dir="ltr">+20 1000 412 119</a></div>
+   <div class="c-row"><span>${c.labels[1]}</span><a href="mailto:${t.contact.email}" dir="ltr">${t.contact.email}</a></div>
+   <div class="c-row"><span>${c.labels[2]}</span><p>${esc(t.contact.address)}</p></div>`;
+ $("privacyLink").textContent = c.privacy; $("termsLink").textContent = c.terms;
+}
+
+$("langBtn").addEventListener("click",()=>{lang = lang==="ar" ? "en" : "ar"; render();});
+const burger = $("burger"), menu = $("mobileMenu");
+burger.addEventListener("click",()=>{
+ const open = menu.classList.toggle("open");
+ burger.classList.toggle("open", open);
+ burger.setAttribute("aria-expanded", open);
+ burger.querySelector("i").className = open ? "ph ph-x" : "ph ph-list";
+});
+menu.addEventListener("click",e=>{
+ if(e.target.tagName==="A"){ menu.classList.remove("open"); burger.classList.remove("open"); burger.querySelector("i").className="ph ph-list"; }
+});
+const io = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+render();
+</script>
+</body>
+</html>
